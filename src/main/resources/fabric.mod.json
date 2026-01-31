@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "betterbees2",
+  "version": "${version}",
+  "name": "BetterBees2",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/betterbees2/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.craftyryte.betterbees2.client.Betterbees2DataGenerator"
+    ],
+    "client": [
+      "me.craftyryte.betterbees2.client.Betterbees2Client"
+    ],
+    "main": [
+      "me.craftyryte.betterbees2.Betterbees2"
+    ]
+  },
+  "mixins": [
+    "betterbees2.mixins.json",
+    {
+      "config": "betterbees2.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
